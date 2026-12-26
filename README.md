@@ -14,7 +14,7 @@ Grab the latest build from **[Releases](https://github.com/harshkgpian/simbench-
 ## Prerequisites (External, Free)
 Install these separately so SimBench can auto-detect them:
 1. **Windows 10 / 11 (64-bit)**
-2. **[OpenFOAM for Windows](https://www.openfoam.com/download/windows)** *(ESI-OpenCFD)* — required for solving & `checkMesh`
+2. **[OpenFOAM for Windows](https://dl.openfoam.com/source/v2512/OpenFOAM-v2512-windows-mingw.exe)** *(ESI-OpenCFD)* — required for solving & `checkMesh`
 3. **[Gmsh 5+](https://gmsh.info/#Download)** — required for 3D meshing *(optional if importing existing `.msh` files)*
 
 ---
