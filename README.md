@@ -60,7 +60,7 @@ Manual MCP JSON snippet:
 
 ## Pro Support & Custom CFD
 SimBenchCFD is free to download and use with no artificial cell caps.  
-For **enterprise deployments**, **high-cell-count / HPC workflows**, **custom OpenFOAM solvers & automation**, or **dedicated CFD engineering support**, open an issue or reach out at: **your-email@example.com**.
+For **enterprise deployments**, **high-cell-count / HPC workflows**, **custom OpenFOAM solvers & automation**, or **dedicated CFD engineering support**, open an issue or reach out at: **harshrjto@gmail.com**.
 
 ## Third-Party Software Notices
 SimBenchCFD dynamically links against **Qt 6** (LGPLv3), **VTK** (BSD 3-Clause), and **OpenCASCADE** (LGPL 2.1), and integrates externally with user-installed **OpenFOAM** (GPLv3) and **Gmsh** (GPLv2+). OpenFOAM and Gmsh are not owned by SimBenchCFD.
